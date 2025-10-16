@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Luxyr - Produits</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/products.js" defer></script>
+<script src="js/script.js" defer></script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="header container">
+  <div class="brand">
+    <div class="logo"><img src="assets/favicon.svg" alt="Luxyr logo" /></div>
+    <div class="logo-text">Luxyr</div>
+  </div>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="produits.html" class="active">Produits</a></li>
+      <li><a href="apropos.html">À propos</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-actions">
+    <button id="theme-toggle" class="theme-toggle" aria-label="Basculer thème">🌙</button>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main class="products-page container">
+  <h1>Collection Luxyr</h1>
+  <div id="productsGrid" class="products-grid"></div>
+</main>
+
+<!-- simple cart modal -->
+<div id="cartModal" class="cart-modal" aria-hidden="true">
+  <div class="cart-panel">
+    <button id="closeCart" class="close">✕</button>
+    <h3>Panier</h3>
+    <ul id="cartList" class="cart-list"></ul>
+    <div class="cart-footer">Total: <strong id="cartTotal">0,00 €</strong></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">© 2025 Luxyr. Tous droits réservés.</div>
+</footer>
+</body>
+</html>
